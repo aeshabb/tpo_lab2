@@ -41,7 +41,7 @@ class CsvWriterTest {
 
         List<String> lines = Files.readAllLines(tempFile);
         assertEquals(6, lines.size()); // header + 5 точек
-        assertEquals("X,F(X)", lines.get(0));
+        assertEquals("X;F(X)", lines.get(0));
     }
 
     @Test
